@@ -1,0 +1,21 @@
+record_id,student_id,student_name,gender,grade,teacher_id,teacher_name,course_id,course_name,attendance_date,attendance_status,exam_id,marks_obtained,max_marks,source_updated_at
+R01001,S001,Aarav Shah,M,10,T001,Priya Sharma,C001,Mathematics,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01002,S002,Diya Rao,F,10,T002,Ravi Menon,C002,Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01003,S003,Ishaan Das,M,10,T003,Neha Gupta,C003,English,2026-12-01,Absent,,,,2026-12-01T00:00:00Z
+R01004,S004,Meera Patel,F,10,T004,Amit Kumar,C004,Computer Science,2026-12-01,Late,,,,2026-12-01T00:00:00Z
+R01005,S005,Kabir Singh,M,10,T001,Priya Sharma,C001,Mathematics,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01006,S006,Ananya Roy,F,10,T002,Ravi Menon,C002,Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01007,S007,Rohan Sen,M,10,T003,Neha Gupta,C003,English,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01008,S008,Sara Ali,F,10,T004,Amit Kumar,C004,Computer Science,2026-12-01,Absent,,,,2026-12-01T00:00:00Z
+R01009,S009,Vivaan Jain,M,10,T001,Priya Sharma,C001,Mathematics,2026-12-01,Late,,,,2026-12-01T00:00:00Z
+R01010,S010,Ira Gupta,F,10,T002,Ravi Menon,C002,Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01011,S011,Arjun Nair,M,10,T003,Neha Gupta,C003,English,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01012,S012,Tara Bose,F,10,T004,Amit Kumar,C004,Computer Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01013,S013,Neel Mehta,M,10,T001,Priya Sharma,C001,Mathematics,2026-12-01,Absent,,,,2026-12-01T00:00:00Z
+R01014,S014,Riya Saha,F,10,T002,Ravi Menon,C002,Science,2026-12-01,Late,,,,2026-12-01T00:00:00Z
+R01015,S015,Dev Kumar,M,10,T003,Neha Gupta,C003,English,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01016,S016,Nisha Iyer,F,10,T004,Amit Kumar,C004,Computer Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01017,S017,Aditya Paul,M,10,T001,Priya Sharma,C001,Mathematics,2026-12-01,Present,,,,2026-12-01T00:00:00Z
+R01018,S018,Maya Joshi,F,10,T002,Ravi Menon,C002,Science,2026-12-01,Absent,,,,2026-12-01T00:00:00Z
+R01019,S019,Om Verma,M,10,T003,Neha Gupta,C003,English,2026-12-01,Late,,,,2026-12-01T00:00:00Z
+R01020,S020,Zoya Khan,F,10,T004,Amit Kumar,C004,Computer Science,2026-12-01,Present,,,,2026-12-01T00:00:00Z
