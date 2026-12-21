@@ -74,11 +74,3 @@ flowchart TD
 3. Upload the sample CSV to `Files/raw/` in the Lakehouse.
 4. Build or sync the pipeline and run it.
 
-## Planned next
-Bronze, Silver and Gold transformations, Power BI report, and DEV/TEST/PROD deployment.
-
-## Known issues
-- The batch ID uses the wrong date format (`avd_1_20260001_v1`), so the same day of different months in a year gets the same ID. Fix: use `yyyyMMdd`.
-- `source_file_size` is not saved on SUCCESS audit rows.
-- The audit table stores the pipeline ID instead of its name.
-- Source and landing file sizes are not compared.
